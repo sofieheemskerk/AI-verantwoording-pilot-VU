@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-afspraken per toetsonderdeel (VU)</title>
+  <meta name="description" content="Hulpmiddel voor docenten om per toetsonderdeel te bepalen en vast te leggen of en hoe generatieve AI is toegestaan.">
+  <link rel="stylesheet" href="css/style.css?v=vu-0.1">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <div class="brand-title">AI-afspraken per toetsonderdeel</div>
+          <div class="brand-sub" id="brand-sub"></div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="save-state" id="save-state" aria-live="polite"></span>
+        <button type="button" class="btn btn-ghost" data-action="nieuw">Nieuw</button>
+        <button type="button" class="btn btn-ghost" data-action="open">Openen</button>
+        <button type="button" class="btn btn-ghost" data-action="download">Opslaan</button>
+      </div>
+    </header>
+
+    <div class="intro">
+      <div class="intro-inner">
+        <p><strong>Zonder AI, tenzij expliciet vermeld.</strong> Dat is het uitgangspunt van het VU-kader. Loop per toetsonderdeel drie blokken door: <em>beslissen</em> of AI mag, <em>borgen</em> hoe je vaststelt wat de student zelf kan, en <em>vastleggen</em> in afspraken voor studenten en een actielijst. Alles blijft in je eigen browser.</p>
+        <button type="button" class="btn btn-sm" data-action="voorbeeld">Bekijk een voorbeeld</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <main id="form" class="form"></main>
+      <aside id="panel" class="panel" aria-label="Voortgang en advies"></aside>
+    </div>
+  </div>
+
+  <div class="preview-bar">
+    <span>Voorbeeld van het rapport</span>
+    <span>
+      <button type="button" class="btn" data-action="preview-sluit">← Terug</button>
+      <button type="button" class="btn btn-primary" data-action="print">PDF maken</button>
+    </span>
+  </div>
+  <div id="rapport"></div>
+
+  <input type="file" id="file-input" accept=".json,application/json" hidden>
+
+  <script src="js/config.js?v=vu-0.1"></script>
+  <script src="js/logic.js?v=vu-0.1"></script>
+  <script src="js/voorbeeld.js?v=vu-0.1"></script>
+  <script src="js/report.js?v=vu-0.1"></script>
+  <script src="js/app.js?v=vu-0.1"></script>
+</body>
+</html>
